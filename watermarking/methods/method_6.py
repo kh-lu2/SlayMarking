@@ -56,9 +56,9 @@ class Method6(BaseWatermarkMethod):
             short_name="DWT-HMD-SVD (Color/Subband)",
             domain="Hybrid Frequency Domain (Luminance)",
             paper_title="Enhanced medical image watermarking using hybrid DWT-HMD-SVD and Arnold scrambling (Generalized)",
-            authors="Extended from Himanshi Chaudhary, Preeti Garg & Virendra P. Vishwakarma",
-            year=2025,
-            venue="Scientific Reports (Extension) / SlayMarking Suite",
+            authors="",
+            year=2026,
+            venue="Extension / SlayMarking Suite",
             abstract=(
                 "Generalized implementation of the hybrid DWT-HMD-SVD watermarking framework with Arnold scrambling. "
                 "Unlike the strict 512×512 grayscale restriction of the original paper, this algorithm separates "

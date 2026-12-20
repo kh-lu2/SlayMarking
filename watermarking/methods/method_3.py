@@ -74,7 +74,7 @@ class Method3(BaseWatermarkMethod):
             short_name="DWT-Schur Fragile",
             domain="Hybrid (DWT-Schur)",
             paper_title="A Fragile Watermarking Scheme for Image Tamper Detection and Recovery Using Hybrid Transform",
-            authors="Prasanth Vaidya S, N V P S Rajesh Kandala, Chandra Mouli PVSSR",
+            authors="Prasanth Vaidya S, Rajesh Kandala, Chandra Mouli PVSSR",
             year=2023,
             venue="Journal of Visual Communication and Image Representation",
             description=(
